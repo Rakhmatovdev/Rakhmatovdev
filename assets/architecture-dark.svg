@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-label="End-to-End System Architecture">
+  <rect x="1" y="1" width="1078" height="248" rx="16" fill="#090E1A" stroke="#1E293B" stroke-width="1.5"/>
+  <g font-family="'Inter',-apple-system,'Segoe UI',Roboto,sans-serif">
+    <text x="26" y="34" font-size="13" font-weight="700" letter-spacing="0.8" fill="#F8FAFC">END-TO-END ENGINEERING ARCHITECTURE</text>
+    <text x="1054" y="34" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#94A3B8">UI → API → DATA / AI → PRODUCTION</text>
+    
+    <g>
+      <rect x="24" y="58" width="246" height="172" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+      <rect x="24" y="58" width="246" height="3" rx="1.5" fill="#38BDF8"/>
+      <text x="40" y="83" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#38BDF8">01 · CLIENT &amp; SPATIAL UI</text>
+      <text x="40" y="106" font-size="14.5" font-weight="700" fill="#F8FAFC">Frontend, GIS &amp; Mobile</text>
+      <line x1="40" y1="118" x2="254" y2="118" stroke="#1F2937" stroke-width="1"/>
+      <circle cx="42" cy="136" r="2.6" fill="#38BDF8"/><text x="52" y="140" font-size="11.5" fill="#CBD5E1">Next.js 16 &amp; React 19 UI</text><circle cx="42" cy="160" r="2.6" fill="#38BDF8"/><text x="52" y="164" font-size="11.5" fill="#CBD5E1">Strict TypeScript &amp; Tailwind</text><circle cx="42" cy="184" r="2.6" fill="#38BDF8"/><text x="52" y="188" font-size="11.5" fill="#CBD5E1">MapLibre GL + PMTiles GIS</text><circle cx="42" cy="208" r="2.6" fill="#38BDF8"/><text x="52" y="212" font-size="11.5" fill="#CBD5E1">Capacitor Mobile &amp; i18n</text>
+    </g>
+    <g>
+      <rect x="286" y="58" width="246" height="172" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+      <rect x="286" y="58" width="246" height="3" rx="1.5" fill="#2DD4BF"/>
+      <text x="302" y="83" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#2DD4BF">02 · API &amp; REAL-TIME CORE</text>
+      <text x="302" y="106" font-size="14.5" font-weight="700" fill="#F8FAFC">High-Throughput Services</text>
+      <line x1="302" y1="118" x2="516" y2="118" stroke="#1F2937" stroke-width="1"/>
+      <circle cx="304" cy="136" r="2.6" fill="#2DD4BF"/><text x="314" y="140" font-size="11.5" fill="#CBD5E1">Go (Gin) High-Speed APIs</text><circle cx="304" cy="160" r="2.6" fill="#2DD4BF"/><text x="314" y="164" font-size="11.5" fill="#CBD5E1">Node.js, Express &amp; Socket.IO</text><circle cx="304" cy="184" r="2.6" fill="#2DD4BF"/><text x="314" y="188" font-size="11.5" fill="#CBD5E1">Python, FastAPI &amp; Async Bots</text><circle cx="304" cy="208" r="2.6" fill="#2DD4BF"/><text x="314" y="212" font-size="11.5" fill="#CBD5E1">JWT Auth, RBAC &amp; Validation</text>
+    </g>
+    <g>
+      <rect x="548" y="58" width="246" height="172" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+      <rect x="548" y="58" width="246" height="3" rx="1.5" fill="#818CF8"/>
+      <text x="564" y="83" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#818CF8">03 · DATA &amp; AI RUNTIME</text>
+      <text x="564" y="106" font-size="14.5" font-weight="700" fill="#F8FAFC">Storage, Cache &amp; Inference</text>
+      <line x1="564" y1="118" x2="778" y2="118" stroke="#1F2937" stroke-width="1"/>
+      <circle cx="566" cy="136" r="2.6" fill="#818CF8"/><text x="576" y="140" font-size="11.5" fill="#CBD5E1">PostgreSQL, Prisma &amp; Alembic</text><circle cx="566" cy="160" r="2.6" fill="#818CF8"/><text x="576" y="164" font-size="11.5" fill="#CBD5E1">MongoDB Atlas &amp; Aggregations</text><circle cx="566" cy="184" r="2.6" fill="#818CF8"/><text x="576" y="188" font-size="11.5" fill="#CBD5E1">Redis Pub/Sub, Cache &amp; Queues</text><circle cx="566" cy="208" r="2.6" fill="#818CF8"/><text x="576" y="212" font-size="11.5" fill="#CBD5E1">Ollama Local LLMs &amp; Vision AI</text>
+    </g>
+    <g>
+      <rect x="810" y="58" width="246" height="172" rx="12" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+      <rect x="810" y="58" width="246" height="3" rx="1.5" fill="#34D399"/>
+      <text x="826" y="83" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#34D399">04 · DELIVERY &amp; QUALITY</text>
+      <text x="826" y="106" font-size="14.5" font-weight="700" fill="#F8FAFC">DevOps &amp; Verification</text>
+      <line x1="826" y1="118" x2="1040" y2="118" stroke="#1F2937" stroke-width="1"/>
+      <circle cx="828" cy="136" r="2.6" fill="#34D399"/><text x="838" y="140" font-size="11.5" fill="#CBD5E1">Docker &amp; Multi-App Compose</text><circle cx="828" cy="160" r="2.6" fill="#34D399"/><text x="838" y="164" font-size="11.5" fill="#CBD5E1">GitHub &amp; GitLab CI/CD Flows</text><circle cx="828" cy="184" r="2.6" fill="#34D399"/><text x="838" y="188" font-size="11.5" fill="#CBD5E1">Playwright E2E &amp; Jest Suites</text><circle cx="828" cy="208" r="2.6" fill="#34D399"/><text x="838" y="212" font-size="11.5" fill="#CBD5E1">Nginx, Linux &amp; Biome Gates</text>
+    </g>
+  </g>
+</svg>

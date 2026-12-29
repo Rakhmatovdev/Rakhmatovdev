@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="340" viewBox="0 0 1080 340" role="img" aria-label="Jasur Rakhmatov — Full-Stack and Systems Software Engineer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="82%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="14%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.75" stroke-opacity="0.35"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="1078" height="338" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="1" y="1" width="1078" height="338" rx="18" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="1078" height="338" fill="url(#grid)"/>
+    <rect x="1" y="1" width="1078" height="338" fill="url(#glowCyan)"/>
+    <rect x="1" y="1" width="1078" height="338" fill="url(#glowIndigo)"/>
+
+    <!-- Top Chrome Header -->
+    <rect x="1" y="1" width="1078" height="44" fill="#0B1120" fill-opacity="0.88"/>
+    <line x1="1" y1="45" x2="1079" y2="45" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="26" cy="23" r="5" fill="#EF4444" fill-opacity="0.85"/>
+    <circle cx="44" cy="23" r="5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="62" cy="23" r="5" fill="#10B981" fill-opacity="0.85"/>
+    <text x="84" y="27" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#94A3B8">~/rakhmatovdev/architecture.ts — Tashkent, UZ</text>
+
+    <!-- Status Pill -->
+    <rect x="760" y="11" width="296" height="24" rx="12" fill="#062E24" stroke="#065F46" stroke-width="1"/>
+    <circle cx="778" cy="23" r="4" fill="#34D399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="790" y="27" font-family="'Inter',-apple-system,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="600" letter-spacing="0.4" fill="#34D399">OPEN TO ENGINEERING &amp; PRODUCT ROLES</text>
+
+    <!-- Left Hero Identity -->
+    <text x="44" y="84" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="600" letter-spacing="1.4" fill="url(#titleAccent)">FULL-STACK &amp; SYSTEMS SOFTWARE ENGINEER</text>
+    <text x="44" y="132" font-family="'Inter',-apple-system,'Segoe UI',Roboto,sans-serif" font-size="42" font-weight="800" letter-spacing="-0.8" fill="#F8FAFC">Jasur Rakhmatov</text>
+    <text x="44" y="164" font-family="'Inter',-apple-system,'Segoe UI',Roboto,sans-serif" font-size="15.5" font-weight="400" fill="#CBD5E1">Building type-safe SaaS platforms, distributed Go &amp; Python services,</text>
+    <text x="44" y="186" font-family="'Inter',-apple-system,'Segoe UI',Roboto,sans-serif" font-size="15.5" font-weight="400" fill="#CBD5E1">real-time WebSocket apps, offline vector GIS, and local AI studios.</text>
+
+    <!-- Capability Pills Row -->
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11.5" font-weight="500" fill="#E2E8F0">
+      <rect x="44" y="210" width="202" height="30" rx="8" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+      <circle cx="60" cy="225" r="3.5" fill="#38BDF8"/>
+      <text x="72" y="229">TS · React 19 · Next 16</text>
+
+      <rect x="256" y="210" width="188" height="30" rx="8" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+      <circle cx="272" cy="225" r="3.5" fill="#2DD4BF"/>
+      <text x="284" y="229">Go · Python · Node.js</text>
+
+      <rect x="454" y="210" width="218" height="30" rx="8" fill="#111827" stroke="#1F2937" stroke-width="1"/>
+      <circle cx="470" cy="225" r="3.5" fill="#818CF8"/>
+      <text x="482" y="229">Postgres · Mongo · Redis</text>
+    </g>
+
+    <!-- Right Floating IDE Card -->
+    <rect x="696" y="64" width="352" height="190" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="1.2"/>
+    <line x1="696" y1="92" x2="1048" y2="92" stroke="#1E293B" stroke-width="1"/>
+    <text x="714" y="82" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="11" fill="#94A3B8">profile.config.ts</text>
+    <text x="976" y="82" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="10.5" fill="#38BDF8">strict: true</text>
+
+    <g font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12">
+      <text x="714" y="116" fill="#94A3B8"><tspan fill="#C084FC">export const</tspan> <tspan fill="#F8FAFC">engineer</tspan> = {</text>
+      <text x="730" y="138" fill="#94A3B8">handle:  <tspan fill="#34D399">"@Rakhmatovdev"</tspan>,</text>
+      <text x="730" y="160" fill="#94A3B8">runtime: [<tspan fill="#38BDF8">"TS"</tspan>, <tspan fill="#38BDF8">"Go"</tspan>, <tspan fill="#38BDF8">"Python"</tspan>],</text>
+      <text x="730" y="182" fill="#94A3B8">domains: [<tspan fill="#FACC15">"SaaS"</tspan>, <tspan fill="#FACC15">"GIS"</tspan>, <tspan fill="#FACC15">"AI"</tspan>],</text>
+      <text x="730" y="204" fill="#94A3B8">bar:     <tspan fill="#34D399">"Clean · Tested · Fast"</tspan></text>
+      <text x="714" y="226" fill="#94A3B8">} <tspan fill="#C084FC">as const</tspan>;</text>
+    </g>
+
+    <!-- Bottom Metrics Strip -->
+    <rect x="1" y="274" width="1078" height="65" fill="#0B1120" fill-opacity="0.92"/>
+    <line x1="1" y1="274" x2="1079" y2="274" stroke="#1E293B" stroke-width="1"/>
+
+    <g font-family="'Inter',-apple-system,'Segoe UI',Roboto,sans-serif">
+      <text x="44" y="297" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">BASE &amp; TIMEZONE</text>
+      <text x="44" y="319" font-size="13.5" font-weight="700" fill="#F8FAFC">Tashkent, UZ (UTC+5)</text>
+
+      <line x1="274" y1="286" x2="274" y2="327" stroke="#1E293B" stroke-width="1"/>
+      <text x="298" y="297" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">CORE ARCHITECTURE</text>
+      <text x="298" y="319" font-size="13.5" font-weight="700" fill="#F8FAFC">Full-Stack · Microservices · GIS</text>
+
+      <line x1="588" y1="286" x2="588" y2="327" stroke="#1E293B" stroke-width="1"/>
+      <text x="612" y="297" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">PLATFORMS SHIPPED</text>
+      <text x="612" y="319" font-size="13.5" font-weight="700" fill="#F8FAFC">Web · Mobile · Desktop AI</text>
+
+      <line x1="864" y1="286" x2="864" y2="327" stroke="#1E293B" stroke-width="1"/>
+      <text x="888" y="297" font-size="10.5" font-weight="600" letter-spacing="1" fill="#94A3B8">QUALITY GATES</text>
+      <text x="888" y="319" font-size="13.5" font-weight="700" fill="#34D399">E2E · CI/CD · RBAC</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1078" height="338" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+</svg>
